@@ -2,3 +2,5 @@
 .jshintrc
 nbproject
 library/wpos/.dbconfig.json
+config.bat
+node_modules
